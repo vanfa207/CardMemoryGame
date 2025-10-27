@@ -19,11 +19,20 @@ body, html {
     width: 100%;
     height: 100%;
     padding-top: 100px;
+    
 }
 
 /* Ensure the Phaser canvas itself is rendered correctly */
 canvas {
     display: block; /* Removes a small default margin below the canvas */
-    border: 5px solid #2c3e50; /* Optional: A nice border around the game */
+    /* border: 5px solid #2c3e50; Optional: A nice border around the game */
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Optional: A subtle shadow */
+}
+
+img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Ensure the image is behind the game canvas */
 }
